@@ -8,8 +8,8 @@ import requests
 app = Flask(__name__)
 CORS(app)
 
-GOOGLE_API_KEY = "AIzaSyCPp-OUX5xASkIUc0s0WxnlmUy5w88E1Kg"
-NEWS_API_KEY = "5a1b00c0124840b9afa899cf2b1c7521"
+GOOGLE_API_KEY = "YOUR_GOOGLE_API_KEY"
+NEWS_API_KEY = "YOUR_NEWS_API_KEY"
 
 @app.route('/analyze', methods=['POST'])
 def analyze():
